@@ -108,6 +108,15 @@
     .cta{display:inline-flex;align-items:center;justify-content:center;gap:.35rem;margin-left:auto;flex-shrink:0;background:var(--accent);color:#fff;font-family:'Oswald',sans-serif;font-size:.92rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.5rem .95rem;border-radius:12px}
     .cta svg{width:16px;height:16px}
 
+    /* CLOSED EVENT: banner across the photo + note in place of the Register button */
+    .is-closed .event-photo img{filter:grayscale(.6) brightness(.8)}
+    .closed-banner{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:2;display:flex;align-items:center;justify-content:center;gap:.45rem;background:rgba(0,34,74,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--gold);font-family:'Oswald',sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.45rem 1rem;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+    .closed-banner svg{width:18px;height:18px}
+    .closed-note{display:flex;gap:.6rem;align-items:flex-start;margin-top:.7rem;background:rgba(0,63,135,.07);border:1px solid rgba(0,63,135,.15);border-radius:12px;padding:.65rem .8rem;font-size:.85rem;line-height:1.45;color:var(--text)}
+    .closed-note svg{width:18px;height:18px;margin-top:.1rem;color:var(--navy)}
+    .closed-note strong{font-weight:700}
+    @media (prefers-color-scheme:dark){.closed-note{background:rgba(255,199,44,.08);border-color:rgba(255,199,44,.22)}.closed-note svg{color:var(--gold)}}
+
     .empty{background:var(--card);border:1px dashed rgba(91,100,117,.35);border-radius:18px;padding:1rem;text-align:center;font-size:.88rem;color:var(--muted)}
     .empty[hidden]{display:none}
 
@@ -170,16 +179,23 @@
         style="--accent"   card color (--accent-light is the lighter version used in dark mode)
         data-start         first day of the event (YYYY-MM-DD); the card disappears on its own that day
         href, photo, title, date text, and description
+      To mark an event closed: change its <a ...> tag to <div ...> (and </a> to </div>),
+      add "is-closed" to its class list, and copy the closed-banner and closed-note
+      blocks from the Fall Campout card in place of the Register button.
     -->
     <div class="section-head"><h2>Events</h2></div>
     <div class="stack">
 
-      <a class="event-card tap reveal" style="--accent:#2e6b3c;--accent-light:#7fcf8f"
-         href="https://pci.jotform.com/form/262724198551160" target="_blank" rel="noopener"
+      <!-- Registration closed. Form was https://pci.jotform.com/form/262724198551160 -->
+      <div class="event-card is-closed reveal" style="--accent:#2e6b3c;--accent-light:#7fcf8f"
          data-start="2026-11-20">
         <div class="event-photo">
           <img src="register-assets/fall-campout.jpg" alt="Scouts and families around a campfire">
           <div class="countdown" hidden><b></b><span></span></div>
+          <div class="closed-banner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            Registration Closed
+          </div>
           <h3>Fall Campout</h3>
         </div>
         <div class="event-body">
@@ -188,11 +204,12 @@
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Camp Tahuaya</span>
           </div>
           <p>Whole-pack family campout. Friday night (Nov 20) is optional, for Webelos &amp; AOL only.</p>
-          <span class="cta">Register
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </span>
+          <div class="closed-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg>
+            <span><strong>Campout registration is closed.</strong> Please contact your den leader to explore options if you still want to attend.</span>
+          </div>
         </div>
-      </a>
+      </div>
 
       <a class="event-card tap reveal" style="--accent:#0a5f95;--accent-light:#6cc4f5"
          href="https://pci.jotform.com/form/250127966469165" target="_blank" rel="noopener"
