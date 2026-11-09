@@ -4,17 +4,6 @@ PRODID:-//advancements.scouting.org///NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pack 0149 (Family)
 BEGIN:VEVENT
-UID:6597967@advancements.scouting.org
-CREATED:20250830T215541Z
-ORGANIZER:David Powers
-DTSTART:20251108T160000Z
-DTEND:20251108T210000Z
-SUMMARY:Scouturday Speedfest - Council Event (Optional)
-DESCRIPTION:https://www.capitolareascouting.org/activities/speedfest/\n
-URL:https://advancements.scouting.org/calendar/event/6597967
-LOCATION:Circuit of the Americas\, 9201 Circuit of the Americas Blvd\, Del Valle\, 78617
-END:VEVENT
-BEGIN:VEVENT
 UID:6597987@advancements.scouting.org
 CREATED:20250830T220437Z
 ORGANIZER:David Powers
