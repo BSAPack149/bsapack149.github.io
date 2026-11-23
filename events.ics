@@ -4,17 +4,6 @@ PRODID:-//advancements.scouting.org///NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pack 0149 (Family)
 BEGIN:VEVENT
-UID:6597987@advancements.scouting.org
-CREATED:20250830T220437Z
-ORGANIZER:David Powers
-DTSTART:20251122T150000Z
-DTEND:20251122T200000Z
-SUMMARY:Cub-O 2025 Orienteering - Council Event (Optional)
-DESCRIPTION:https://scoutingevent.com/564-102781\nRegistration required to attend.\n
-URL:https://advancements.scouting.org/calendar/event/6597987
-LOCATION:None
-END:VEVENT
-BEGIN:VEVENT
 UID:6644669@advancements.scouting.org
 CREATED:20250913T214057Z
 ORGANIZER:David Powers
