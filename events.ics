@@ -4,17 +4,6 @@ PRODID:-//advancements.scouting.org///NONSGML v1.0//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pack 0149 (Family)
 BEGIN:VEVENT
-UID:6644669@advancements.scouting.org
-CREATED:20250913T214057Z
-ORGANIZER:David Powers
-DTSTART:20251210T003000Z
-DTEND:20251210T020000Z
-SUMMARY:Holiday Bazaar 2025 - Pack 149
-DESCRIPTION:&nbsp;&nbsp;Details here: https://docs.google.com/document/d/1k57auMMK4lW4OMwjAe2sx1JchOfwvq3WLsy8yiZtKfQ/edit?usp=sharing\n
-URL:https://advancements.scouting.org/calendar/event/6644669
-LOCATION:Spicewood Elementary Cafeteria
-END:VEVENT
-BEGIN:VEVENT
 UID:6644672@advancements.scouting.org
 CREATED:20250913T214506Z
 ORGANIZER:David Powers
